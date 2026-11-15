@@ -430,46 +430,46 @@
 			"showAllLabel": "Show all blogs",
 			"posts": [
 				{
-					"title": "The iPhone Duo Is Coming: What iOS Developers Need to Know About Foldable Apps",
-					"url": "https://khatzie.medium.com/the-iphone-duo-is-coming-what-ios-developers-need-to-know-about-foldable-apps-042437401780?source=rss-804148b8f02b------2",
-					"date": "Oct 26, 2026",
-					"excerpt": "Apple has entered a new chapter in the iPhone’s evolution.",
-					"tags": ["Iphone Duo", "Mobile App Development", "SwiftUI"]
+					"title": "Google Cloud Logging and Monitoring: How to Debug Cloud Applications in Production",
+					"url": "https://khatzie.medium.com/google-cloud-logging-and-monitoring-how-to-debug-cloud-applications-in-production-978c5971554b?source=rss-804148b8f02b------2",
+					"date": "Nov 13, 2026",
+					"excerpt": "When you’re developing an application locally, debugging is relatively straightforward.",
+					"tags": ["Google Cloud", "Gcp", "Software Engineering"]
 				},
 				{
-					"title": "My First Cloud SQL Database: Connecting a Cloud Run Application to PostgreSQL",
-					"url": "https://khatzie.medium.com/my-first-cloud-sql-database-connecting-a-cloud-run-application-to-postgresql-75e7fcae1c4e?source=rss-804148b8f02b------2",
-					"date": "Oct 15, 2026",
-					"excerpt": "Learn how to connect a Node.js application running on Google Cloud Run to a managed PostgreSQL database using Cloud SQL, environment variables, and secure credentials.",
-					"tags": ["Gcp", "Cloud Computing", "Cloud Sql"]
+					"title": "Understanding iOS Runners: Why Your CI/CD Pipeline Needs a Mac",
+					"url": "https://khatzie.medium.com/understanding-ios-runners-why-your-ci-cd-pipeline-needs-a-mac-d8d00ded5b84?source=rss-804148b8f02b------2",
+					"date": "Nov 12, 2026",
+					"excerpt": "If you’ve ever tried automating an iOS application build, you’ve probably encountered one important limitation:",
+					"tags": ["Xcode", "iOS Development", "Mobile Development"]
 				},
 				{
-					"title": "My First Cloud Run Deployment: From Local Code to the Cloud",
-					"url": "https://khatzie.medium.com/my-first-cloud-run-deployment-from-local-code-to-the-cloud-12c756c80e02?source=rss-804148b8f02b------2",
-					"date": "Oct 14, 2026",
-					"excerpt": "Learn how to deploy a local application to Google Cloud Run, understand containers, configure environment variables, and troubleshoot your first cloud deployment.",
-					"tags": ["Runcloud", "Web Development", "Gcp"]
+					"title": "SwiftUI in 2026: What Developers Should Stop Doing and Start Doing",
+					"url": "https://khatzie.medium.com/swiftui-in-2026-what-developers-should-stop-doing-and-start-doing-938359d65762?source=rss-804148b8f02b------2",
+					"date": "Nov 11, 2026",
+					"excerpt": "SwiftUI has matured. The way we build applications with it should mature, too.",
+					"tags": ["Swift", "SwiftUI", "iOS Development"]
 				},
 				{
-					"title": "My First GCP Project: Understanding Projects, Regions, and Resources",
-					"url": "https://khatzie.medium.com/my-first-gcp-project-understanding-projects-regions-and-resources-dfd21bf72cc7?source=rss-804148b8f02b------2",
-					"date": "Oct 13, 2026",
-					"excerpt": "A beginner-friendly guide to GCP projects, regions, zones, and resources — and why these concepts matter before you deploy anything.",
-					"tags": ["Software Development", "Programming", "Google Cloud"]
+					"title": "Building SwiftUI Apps for iPhone Duo: What Developers Need to Change",
+					"url": "https://khatzie.medium.com/building-swiftui-apps-for-iphone-duo-what-developers-need-to-change-55f7bc70adf9?source=rss-804148b8f02b------2",
+					"date": "Nov 9, 2026",
+					"excerpt": "The foldable iPhone introduces a new way to experience iOS. Here’s how SwiftUI developers can prepare their applications for a device that changes its shape while the app is running.",
+					"tags": ["Apple", "Mobile Development", "iOS Development"]
 				},
 				{
-					"title": "GCP for Developers: What You Actually Need to Know in 2026",
-					"url": "https://khatzie.medium.com/gcp-for-developers-what-you-actually-need-to-know-in-2026-b42d6c51613a?source=rss-804148b8f02b------2",
-					"date": "Oct 12, 2026",
-					"excerpt": "You don’t need to learn all of Google Cloud. Start with the services that actually matter when building and deploying applications.",
-					"tags": ["Gcp", "Software Development", "DevOps"]
+					"title": "Database Connection Pooling: Why Your Backend Needs It",
+					"url": "https://khatzie.medium.com/database-connection-pooling-why-your-backend-needs-it-93a9da722321?source=rss-804148b8f02b------2",
+					"date": "Nov 8, 2026",
+					"excerpt": "Your database might not be slow. Your application might simply be opening too many connections.",
+					"tags": ["Design Systems", "Backend Development", "Database"]
 				},
 				{
-					"title": "Instruments for iOS Developers: The Beginner-Friendly Guide I Wish I Had",
-					"url": "https://khatzie.medium.com/instruments-for-ios-developers-the-beginner-friendly-guide-i-wish-i-had-6ded74c0a19f?source=rss-804148b8f02b------2",
-					"date": "Oct 11, 2026",
-					"excerpt": "If you are an iOS developer, you’ve probably heard someone say:",
-					"tags": ["Performance Optimization", "Xcode", "iOS Development"]
+					"title": "I Let AI Build My SwiftUI App. Here’s What It Got Wrong.",
+					"url": "https://khatzie.medium.com/i-let-ai-build-my-swiftui-app-heres-what-it-got-wrong-bdd0b414d15d?source=rss-804148b8f02b------2",
+					"date": "Nov 8, 2026",
+					"excerpt": "AI can write SwiftUI code in seconds. But building an application that actually works in production is a completely different story.",
+					"tags": ["SwiftUI", "Coding", "iOS Development"]
 				}
 			]
 		},
