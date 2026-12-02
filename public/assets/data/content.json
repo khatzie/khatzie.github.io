@@ -430,46 +430,46 @@
 			"showAllLabel": "Show all blogs",
 			"posts": [
 				{
-					"title": "Google Cloud Logging and Monitoring: How to Debug Cloud Applications in Production",
-					"url": "https://khatzie.medium.com/google-cloud-logging-and-monitoring-how-to-debug-cloud-applications-in-production-978c5971554b?source=rss-804148b8f02b------2",
-					"date": "Nov 13, 2026",
-					"excerpt": "When you’re developing an application locally, debugging is relatively straightforward.",
-					"tags": ["Google Cloud", "Gcp", "Software Engineering"]
+					"title": "Optimizing iOS CI/CD: How to Make Xcode Builds Faster",
+					"url": "https://khatzie.medium.com/optimizing-ios-ci-cd-how-to-make-xcode-builds-faster-bbe825fc3a62?source=rss-804148b8f02b------2",
+					"date": "Dec 2, 2026",
+					"excerpt": "Practical techniques for reducing Xcode build times, improving caching, optimizing automated tests, and making your iOS CI/CD pipeline more efficient.",
+					"tags": ["CI CD Pipeline", "DevOps", "Swift"]
 				},
 				{
-					"title": "Understanding iOS Runners: Why Your CI/CD Pipeline Needs a Mac",
-					"url": "https://khatzie.medium.com/understanding-ios-runners-why-your-ci-cd-pipeline-needs-a-mac-d8d00ded5b84?source=rss-804148b8f02b------2",
-					"date": "Nov 12, 2026",
-					"excerpt": "If you’ve ever tried automating an iOS application build, you’ve probably encountered one important limitation:",
-					"tags": ["Xcode", "iOS Development", "Mobile Development"]
+					"title": "The Future of iOS Development: What Developers Should Prepare for in 2027",
+					"url": "https://khatzie.medium.com/the-future-of-ios-development-what-developers-should-prepare-for-in-2027-235ad72f623a?source=rss-804148b8f02b------2",
+					"date": "Dec 1, 2026",
+					"excerpt": "iOS development is entering another major transition.",
+					"tags": ["Artificial Intelligence", "Mobile App Development", "Swift"]
 				},
 				{
-					"title": "SwiftUI in 2026: What Developers Should Stop Doing and Start Doing",
-					"url": "https://khatzie.medium.com/swiftui-in-2026-what-developers-should-stop-doing-and-start-doing-938359d65762?source=rss-804148b8f02b------2",
-					"date": "Nov 11, 2026",
-					"excerpt": "SwiftUI has matured. The way we build applications with it should mature, too.",
-					"tags": ["Swift", "SwiftUI", "iOS Development"]
+					"title": "I Built an AI-Powered iOS App Without Sending Data to a Server",
+					"url": "https://khatzie.medium.com/i-built-an-ai-powered-ios-app-without-sending-data-to-a-server-f482339dbf22?source=rss-804148b8f02b------2",
+					"date": "Nov 30, 2026",
+					"excerpt": "What happens when you combine Apple’s on-device intelligence capabilities with SwiftUI? You can build intelligent mobile experiences without making a user’s personal data leave their device.",
+					"tags": ["iOS Development", "Mobile App Development", "Swift"]
 				},
 				{
-					"title": "Building SwiftUI Apps for iPhone Duo: What Developers Need to Change",
-					"url": "https://khatzie.medium.com/building-swiftui-apps-for-iphone-duo-what-developers-need-to-change-55f7bc70adf9?source=rss-804148b8f02b------2",
-					"date": "Nov 9, 2026",
-					"excerpt": "The foldable iPhone introduces a new way to experience iOS. Here’s how SwiftUI developers can prepare their applications for a device that changes its shape while the app is running.",
-					"tags": ["Apple", "Mobile Development", "iOS Development"]
+					"title": "Google Cloud Storage Explained: Buckets, Objects, Permissions, and Uploading Files",
+					"url": "https://khatzie.medium.com/google-cloud-storage-explained-buckets-objects-permissions-and-uploading-files-7c12b7ae9511?source=rss-804148b8f02b------2",
+					"date": "Nov 28, 2026",
+					"excerpt": "When building backend applications, storing data in a database is only part of the picture.",
+					"tags": ["Google Cloud Platform", "Software Development", "Google Cloud"]
 				},
 				{
-					"title": "Database Connection Pooling: Why Your Backend Needs It",
-					"url": "https://khatzie.medium.com/database-connection-pooling-why-your-backend-needs-it-93a9da722321?source=rss-804148b8f02b------2",
-					"date": "Nov 8, 2026",
-					"excerpt": "Your database might not be slow. Your application might simply be opening too many connections.",
-					"tags": ["Design Systems", "Backend Development", "Database"]
+					"title": "Your SwiftUI Architecture Will Not Survive a 100-Screen Application",
+					"url": "https://khatzie.medium.com/your-swiftui-architecture-will-not-survive-a-100-screen-application-4485625d0311?source=rss-804148b8f02b------2",
+					"date": "Nov 26, 2026",
+					"excerpt": "SwiftUI makes it easy to build your first few screens. But when your application grows to 50, 80, or 100 screens, the architecture decisions you made early can become your biggest technical problems.",
+					"tags": ["SwiftUI", "Mobile App Development", "Software Architecture"]
 				},
 				{
-					"title": "I Let AI Build My SwiftUI App. Here’s What It Got Wrong.",
-					"url": "https://khatzie.medium.com/i-let-ai-build-my-swiftui-app-heres-what-it-got-wrong-bdd0b414d15d?source=rss-804148b8f02b------2",
-					"date": "Nov 8, 2026",
-					"excerpt": "AI can write SwiftUI code in seconds. But building an application that actually works in production is a completely different story.",
-					"tags": ["SwiftUI", "Coding", "iOS Development"]
+					"title": "Self-Hosted iOS Runners: Is a Mac mini Enough for CI/CD?",
+					"url": "https://khatzie.medium.com/self-hosted-ios-runners-is-a-mac-mini-enough-for-ci-cd-17dee7993cc8?source=rss-804148b8f02b------2",
+					"date": "Nov 25, 2026",
+					"excerpt": "Can a small Apple Silicon Mac power your entire iOS build pipeline? Here’s what you need to know before turning a Mac mini into your own CI/CD machine.",
+					"tags": ["iOS Development", "Xcode", "DevOps"]
 				}
 			]
 		},
